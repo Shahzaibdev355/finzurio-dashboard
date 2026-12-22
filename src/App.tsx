@@ -8,7 +8,6 @@ import MarketsPage from '@/pages/markets';
 import PortfolioPage from '@/pages/portfolio';
 import SettingsPage from '@/pages/settings';
 import { FinzurioShell } from '@/components/finpilot-shell';
-import { Toaster } from 'sonner';
 import {
   Route,
   Switch,
@@ -50,7 +49,6 @@ function App() {
       <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
         <Router />
       </WouterRouter>
-      <Toaster position="bottom-right" richColors />
     </TooltipProvider>
   );
 }
